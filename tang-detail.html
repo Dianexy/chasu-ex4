@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>茶俗馆 - 唐朝 · 煎茶雅俗</title>
+    <style>
+        /* 与实验4精简版样式统一，仅修改图片相关样式 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", "楷体", sans-serif;
+        }
+        body {
+            background-color: #f5f9f5;
+            color: #2d3b2d;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            width: 90%;
+            margin: 0 auto;
+            padding: 20px 0;
+            opacity: 0;
+            animation: fadeIn 1s ease forwards 0.2s;
+        }
+        .header {
+            text-align: center;
+            padding: 30px 0;
+            margin-bottom: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+        .header h1 {
+            font-size: 2.2rem;
+            color: #1b5e20;
+            font-family: "楷体";
+        }
+        .header .subtitle {
+            font-size: 1.2rem;
+            color: #4caf50;
+            margin-top: 10px;
+        }
+        .custom-detail {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+            margin: 20px 0;
+            /* 保证图片容器内边距合理 */
+            overflow: hidden;
+        }
+        .custom-detail h3 {
+            color: #1b5e20;
+            font-family: "楷体";
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        /* 核心修改：图片自适应样式 */
+        .custom-img-box {
+            /* 图片容器：宽度100%，高度自适应 */
+            width: 100%;
+            margin: 20px 0;
+            border-radius: 12px;
+            overflow: hidden; /* 防止图片超出圆角 */
+        }
+        .custom-img {
+            /* 图片：宽度自适应容器，高度自动匹配，不拉伸 */
+            width: 100%;
+            height: auto;
+            object-fit: contain; /* 保持图片比例，完整显示 */
+            display: block; /* 消除图片底部空白 */
+        }
+        .custom-detail ul {
+            line-height: 2;
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+        .btn {
+            display: block;
+            width: fit-content;
+            padding: 12px 24px;
+            background-color: #4caf50;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-family: "楷体";
+            font-size: 1rem;
+            transition: background-color 0.3s ease;
+            margin: 20px auto;
+        }
+        .btn:hover {
+            background-color: #388e3c;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>唐朝 · 煎茶雅俗</h1>
+            <p class="subtitle">盛世大唐的煎茶之风（陆羽《茶经》核心范式）</p>
+        </div>
+
+        <div class="custom-detail">
+            <div class="custom-img-box">
+                <img src="https://img2.baidu.com/it/u=3941431025,2985213810&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=646" alt="唐朝煎茶" class="custom-img">
+            </div>
+            <h3>唐朝煎茶核心习俗</h3>
+            <ul>
+                <li><strong>核心方式</strong>：煎茶（煮茶），区别于宋点茶、明清泡茶，为唐代主流饮茶法；</li>
+                <li><strong>核心器具</strong>：风炉（煮水）、鍑（煎茶锅）、竹夹（搅茶）、碗（品饮），依《茶经》规制；</li>
+                <li><strong>煎茶流程</strong>：炙茶→碾茶→罗茶→煮水→投茶→击拂→分茶，讲究“三沸”火候；</li>
+                <li><strong>风味特点</strong>：茶汤偏稠，常加盐调味（唐茶不尚甜，重本味+盐香）；</li>
+                <li><strong>文化背景</strong>：陆羽《茶经》奠定煎茶体系，上至宫廷（清明茶宴），下至文人雅士（茶会赋诗）；</li>
+                <li><strong>地域关联</strong>：以长安、江南为核心，茶品多为团饼茶（蒸青压制成型）。</li>
+            </ul>
+        </div>
+
+        <a href="index-tea-custom.html" class="btn">返回茶俗馆首页</a>
+    </div>
+</body>
+</html>

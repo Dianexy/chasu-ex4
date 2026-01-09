@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>茶俗馆 - 中国茶俗发展</title>
+    <link rel="stylesheet" href="css/style.css">
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- 头部标题：保留原样式，精简无冗余 -->
+        <div class="header">
+            <h1 style="font-size: 1.2rem; color: #4caf50; margin-bottom: 8px;">茶俗馆</h1>
+            <h2 style="font-size: 2.5rem; color: #1b5e20; font-family: '楷体'; text-shadow: 2px 2px 4px rgba(27, 94, 32, 0.2);">中国茶俗发展</h2>
+            <p class="subtitle">从先秦到清代，领略茶文化的千年演变</p>
+        </div>
+
+        <!-- 视频模块：自适应，不拉伸，保留原视频链接 -->
+        <div class="video-box">
+            <iframe src="//player.bilibili.com/player.html?isOutside=true&aid=1450108321&bvid=BV1pv421i71Q&cid=1425130851&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+        </div>
+
+        <!-- 四张茶文化图片：自适应静态排版，图片链接不变，无轮播无特效 -->
+        <div class="tea-img-group">
+            <div class="tea-img-item">
+                <img src="https://img0.baidu.com/it/u=3519801799,2815828002&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=800" alt="备茶：茶文化的开端">
+            </div>
+            <div class="tea-img-item">
+                <img src="https://img0.baidu.com/it/u=3335285951,303352375&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=500" alt="温具：传统茶艺步骤">
+            </div>
+            <div class="tea-img-item">
+                <img src="https://img0.baidu.com/it/u=3483308850,909152584&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=500" alt="冲泡：明代泡茶革命">
+            </div>
+            <div class="tea-img-item">
+                <img src="https://img1.baidu.com/it/u=3201666518,2847323299&fm=253&fmt=auto&app=120&f=JPEG?w=500&h=500" alt="品饮：清代市井茶风">
+            </div>
+        </div>
+
+        <!-- 核心保留：完整时间轴（先秦-清代）+ 新增【可视化时间轴线样式】 -->
+        <div class="timeline">
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h3><a href="xianqin-detail.html">先秦：茶的起源</a></h3>
+                    <p>茶最初以药用、食用形态出现，巴蜀地区为原产地，《神农本草经》首次记载茶的药用价值。</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <h3><a href="lianghan-detail.html">两汉：茶俗萌芽</a></h3>
+                    <p>饮茶习俗初现，《僮约》记载“烹荼尽具”，茶从药用逐渐转向日常饮用。</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h3><a href="tang-detail.html">唐代：茶文化繁荣</a></h3>
+                    <p>煎茶法成为主流，陆羽著《茶经》，茶文化形成完整体系，茶事普及朝野。</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <h3><a href="song-detail.html">宋代：极致风雅</a></h3>
+                    <p>点茶、斗茶成风，宋徽宗著《大观茶论》，茶文化达到艺术巅峰。</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h3><a href="yuan-detail.html">元代：承前启后</a></h3>
+                    <p>散茶兴起，茶俗从贵族雅事转向平民日常，简化饮茶方式。</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <h3><a href="ming-detail.html">明代：泡茶革命</a></h3>
+                    <p>朱元璋废团改散，沸水冲泡散茶成为主流，茶具与茶艺进一步发展。</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h3><a href="qing-detail.html">清代：市井茶风</a></h3>
+                    <p>茶馆文化鼎盛，工夫茶兴起，茶叶全球化，茶文化多元融合。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        /* 全局基础样式：实验4极简标准，和茶艺馆/茶俗馆首页完全统一 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "微软雅黑", "楷体", sans-serif;
+        }
+        body {
+            background-color: #f5f9f5;
+            color: #2d3b2d;
+            line-height: 1.6;
+            padding: 10px 0;
+        }
+        .container {
+            max-width: 1200px;
+            width: 90%;
+            margin: 0 auto;
+        }
+        /* 标题样式：保留原效果，无修改 */
+        .header {
+            text-align: center;
+            padding: 20px 0;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            font-family: "楷体";
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        .header h2 {
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #4caf50;
+            font-size: 1rem;
+        }
+        /* 视频模块：完全自适应，不拉伸变形 */
+        .video-box {
+            width: 100%;
+            height: auto;
+            margin: 20px auto;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .video-box iframe {
+            width: 100%;
+            height: 400px;
+            display: block;
+        }
+        /* 图片组 自适应样式（无轮播、无拖拽、无特效），图片完全按比例显示 */
+        .tea-img-group {
+            width: 100%;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+        .tea-img-item {
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .tea-img-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: contain;
+        }
+
+        /* ===================== 核心新增：完整的时间轴样式 ===================== */
+        .timeline {
+            position: relative;
+            width: 100%;
+            margin: 40px auto;
+            padding: 20px 0;
+        }
+        /* 时间轴 中间竖线（核心） */
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 3px;
+            background-color: #4caf50;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1;
+        }
+        /* 时间轴左右项 */
+        .timeline-item {
+            position: relative;
+            width: 50%;
+            padding: 15px 30px;
+            margin: 20px 0;
+        }
+        /* 时间轴 圆形节点（核心） */
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 18px;
+            height: 18px;
+            background-color: #fff;
+            border: 3px solid #1b5e20;
+            border-radius: 50%;
+            top: 20px;
+            z-index: 2;
+        }
+        /* 左侧内容 */
+        .timeline-item.left {
+            left: 0;
+            text-align: right;
+        }
+        /* 右侧内容 */
+        .timeline-item.right {
+            left: 50%;
+            text-align: left;
+        }
+        /* 左右节点位置定位 */
+        .timeline-item.left::after {
+            right: -9px;
+        }
+        .timeline-item.right::after {
+            left: -9px;
+        }
+        /* 时间轴内容卡片样式 */
+        .timeline-content {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(27,94,32,0.08);
+        }
+        .timeline-content h3 {
+            color: #1b5e20;
+            font-family: "楷体";
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+        }
+        /* 时间轴链接样式：实验4极简hover效果 */
+        .timeline-content h3 a {
+            color: #1b5e20;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .timeline-content h3 a:hover {
+            color: #4caf50;
+            text-decoration: underline;
+        }
+        .timeline-content p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        /* 响应式适配：小屏自动适配，完美显示 */
+        @media (max-width: 768px) {
+            .video-box iframe {
+                height: 220px;
+            }
+            .header h2 {
+                font-size: 1.8rem;
+            }
+            /* 小屏时间轴变成竖向单列，居中显示 */
+            .timeline::after {
+                left: 31px;
+            }
+            .timeline-item {
+                width: 100%;
+                left: 0 !important;
+                text-align: left !important;
+                padding-left: 60px;
+                padding-right: 20px;
+            }
+            .timeline-item::after {
+                left: 22px !important;
+                right: auto !important;
+            }
+        }
+    </style>
+
+	<script src="js/main.js"></script>
+</body>
+</html>
